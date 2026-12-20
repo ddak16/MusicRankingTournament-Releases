@@ -1,0 +1,6 @@
+Rivalry — Music Ranking Tournament 0.1.0
+
+First playable native Windows release. Automatically reads PMRD's local library without modifying it. Supports songs and albums, playlists, genre, artist, favorites and score filters.
+Five modes: Knockout, Crown Run, Ranked Duels, Artist Clash, Round Robin. Save and resume, undo, skip where allowed, brackets, session standings, rating surprises and independent Elo rankings.
+PMRD-inspired glass theme, animated artwork backgrounds, cover halos and smooth matchup transitions. Reduced motion and scaling settings.
+Token-free updates and installed version recovery. Progress is saved separately under LocalAppData\MRT. PMRD remains the source library and is never overwritten.
