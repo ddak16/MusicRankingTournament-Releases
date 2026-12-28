@@ -1,10 +1,9 @@
-Rivalry — Music Ranking Tournament 0.2.1
+Rivalry 0.3.0 — Question games and personal artist verdicts
 
-- Full-width match arena hides the sidebar by default; an optional dimmed-sidebar layout is available in Settings > Gameplay. Quit confirmation is inside the app. Quitting really ends the session, retaining decisions already made; fixed End session and continue.
-- Entire contender cards are clickable, with animated hover, press and winner feedback. Cleaner metadata; optionally show glowing PMRD scores. Keyboard shortcuts still work without on-screen hints.
-- Quick Play starts 10 random song matchups immediately, without setup.
-- Tournament points begin at zero: +5 per win, with +15/+10/+5 podium bonuses for completed knockout/league tournaments (crown champion/runner-up +15/+10). Ties share placement. Previous match votes are recalculated under the new scoring rules.
-- Reset ranks and reset history independently, with confirmation and local backup support.
-- PMRD is still read-only; no ratings or source data are overwritten.
-
-- Confirmation overlay hardened and keyboard/mouse controls tested. Rank/history resets write a newer compatible-in-Rivalry-0.2.1 save format; 0.1.0 cannot load reset saves safely. Export a backup before resetting or rolling back.
+- Question Duels: compare two songs against a specific criterion, such as strongest riff, chorus, bridge, production, vocal performance, weakest payoff or most replayable.
+- Artist Awards: choose an artist and select any of their imported songs as the answer to each question. Search by song or album, filter by album and optionally write why.
+- Artist Deep Dive: broad, longer questionnaires, including favorite/worst overall, catchiest song, best opening and instrumental, and a detailed song-by-song verdict grouped into strengths, criticisms and character. Written notes are preserved verbatim.
+- Quick play for each question mode: 10 random song duels, 12 random-artist awards, or a 40-question random-artist deep dive. Configured sessions offer category/length choices and artist selection.
+- Insights: saved question answers, current artist verdicts based on each criterion's most recent answer, session history and exportable text reports.
+- Questionnaire choices never affect tournament points or PMRD ratings. Undo, skip, real quit and saved history work with question modes.
+- Starting a question session upgrades the saves to format 3; older versions cannot safely open those saves. Back up before rolling back. The existing PMRD read-only integration and all six tournament modes remain.
